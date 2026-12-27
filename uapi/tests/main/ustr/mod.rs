@@ -363,7 +363,9 @@ fn into() {
         "a"
     );
     assert_eq!(&Path::new("a").into_ustr().to_ustring(), "a");
-    assert_eq!(&Path::new("a").to_path_buf().into_ustr().to_ustring(), "a");
+    let path = PathBuf::from("a");
+    assert_eq!(&IntoUstr::into_ustr(&path).to_ustring(), "a");
+    assert_eq!(&path.into_ustr().to_ustring(), "a");
     assert_eq!(
         &CStr::from_bytes_with_nul(b"a\0")
             .unwrap()

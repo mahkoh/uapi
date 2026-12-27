@@ -120,6 +120,12 @@ impl<'a> IntoUstr<'a> for &'a Path {
     }
 }
 
+impl<'a> IntoUstr<'a> for &'a PathBuf {
+    fn into_ustr(self) -> Cow<'a, Ustr> {
+        self.as_path().into_ustr()
+    }
+}
+
 impl<'a> IntoUstr<'a> for PathBuf {
     fn into_ustr(self) -> Cow<'a, Ustr> {
         self.into_os_string().into_ustr()
