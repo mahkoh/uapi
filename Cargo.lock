@@ -204,7 +204,7 @@ dependencies = [
 
 [[package]]
 name = "uapi"
-version = "0.2.13"
+version = "0.2.14"
 dependencies = [
  "cc",
  "cfg-if",
@@ -216,7 +216,7 @@ dependencies = [
 
 [[package]]
 name = "uapi-proc"
-version = "0.0.5"
+version = "0.0.6"
 dependencies = [
  "lazy_static",
  "libc",
